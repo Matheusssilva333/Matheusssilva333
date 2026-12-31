@@ -6,6 +6,8 @@
 
 💻 Focado em projetos de automação, análise de dados e engenharia
 
+
+
 Minhas ferramentas de trabalho (Stack):
 
 # Linguagens de programação
