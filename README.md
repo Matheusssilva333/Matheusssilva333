@@ -8,6 +8,9 @@
 
 
 
+
+
+
 Minhas ferramentas de trabalho (Stack):
 
 # Linguagens de programação
